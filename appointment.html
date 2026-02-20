@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book an appointment at Ojas Multispeciality Hospital. Online appointment booking for consultations with our specialists in Gwalior.">
+  <meta name="keywords" content="book appointment, hospital appointment, online booking, Gwalior">
+  <title>Book Appointment | Ojas Multispeciality Hospital</title>
+  <link rel="canonical" href="https://ojas-hospital.local/appointment.html">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <a href="/">Ojas Hospital</a>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="lending.html">Loans & Financing</a>
+        <a href="appointment.html">Appointment</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="mobile-menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Book an Appointment</h1>
+        <p class="hero-tagline">Schedule Your Consultation with Our Specialists</p>
+      </div>
+    </section>
+
+    <!-- Appointment Form Section -->
+    <section class="section">
+      <div class="container">
+        <div style="max-width: 700px; margin: 0 auto;">
+          <h2 class="text-center">Appointment Request Form</h2>
+          <p class="text-center" style="margin-bottom: 2rem;">Fill out the form below to request an appointment. We'll contact you within 2 hours to confirm your booking.</p>
+          
+          <form id="appointmentForm">
+            <div class="form-group">
+              <label for="patientName">Full Name *</label>
+              <input type="text" id="patientName" name="patientName" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="patientPhone">Phone Number *</label>
+              <input type="tel" id="patientPhone" name="patientPhone" placeholder="10-digit phone number" maxlength="15" required>
+            </div>
+
+            <div class="form-group">
+              <label for="patientEmail">Email (Optional)</label>
+              <input type="email" id="patientEmail" name="patientEmail" placeholder="your.email@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="department">Department/Specialization *</label>
+              <select id="department" name="department" required>
+                <option value="">-- Select Department --</option>
+                <option value="emergency">Emergency Medicine</option>
+                <option value="cardiology">Cardiology (Heart)</option>
+                <option value="surgery">General Surgery</option>
+                <option value="orthopedics">Orthopedics (Bones)</option>
+                <option value="obstetrics">Obstetrics & Gynecology</option>
+                <option value="pediatrics">Pediatrics (Children)</option>
+                <option value="internal">Internal Medicine</option>
+                <option value="ent">ENT (Ear, Nose, Throat)</option>
+                <option value="diagnostics">Radiology & Diagnostics</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="preferredDate">Preferred Date *</label>
+              <input type="date" id="preferredDate" name="preferredDate" required>
+            </div>
+
+            <div class="form-group">
+              <label for="preferredTime">Preferred Time (Optional)</label>
+              <input type="time" id="preferredTime" name="preferredTime" placeholder="09:00 AM">
+            </div>
+
+            <div class="form-group">
+              <label for="problem">Chief Complaint / Problem Description *</label>
+              <textarea id="problem" name="problem" placeholder="Please describe your health concern briefly..." required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="medicalHistory">Medical History (Optional)</label>
+              <textarea id="medicalHistory" name="medicalHistory" placeholder="Any relevant medical history or ongoing medications..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Request Appointment</button>
+
+            <p style="font-size: 0.9rem; color: var(--text-light); margin-top: 1rem; text-align: center;">
+              By submitting this form, you agree to our privacy policy and consent for contact.
+            </p>
+          </form>
+
+          <!-- Thank You Message (Hidden by default) -->
+          <div id="thankYouMessage" class="alert alert-success hidden">
+            <h3 style="margin-top: 0;">✓ Thank You!</h3>
+            <p><strong>Your appointment request has been received.</strong></p>
+            <p>We will contact you at <strong id="confirmPhone"></strong> within 2 hours to confirm your appointment date and time.</p>
+            <p style="margin-bottom: 0;">If you don't hear from us, please call us directly at <a href="tel:+919876543210" class="call-now">+91-9876-543-210</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alternative Contact Methods -->
+    <section class="section section--light-bg">
+      <div class="container">
+        <h2 class="text-center">Other Ways to Book</h2>
+        <div class="card-grid">
+          <div class="card text-center">
+            <h3>📞 Call Us</h3>
+            <p>Speak directly with our appointment team for immediate booking.</p>
+            <a href="tel:+919876543210" class="btn btn-primary">Call Now</a>
+          </div>
+          <div class="card text-center">
+            <h3>📧 Send Email</h3>
+            <p>Email your appointment request and we'll get back to you.</p>
+            <a href="mailto:appointments@ojashospital.com" class="btn btn-primary">Email Request</a>
+          </div>
+          <div class="card text-center">
+            <h3>💬 WhatsApp</h3>
+            <p>Quick booking through WhatsApp chat with our team.</p>
+            <a href="https://wa.me/919876543210" class="btn btn-primary" target="_blank">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="text-center">Frequently Asked Questions</h2>
+        <div style="max-width: 800px; margin: 2rem auto;">
+          
+          <div class="card">
+            <h3>How long does it take to get an appointment?</h3>
+            <p>We aim to confirm appointments within 2 hours of your request. Emergency cases are prioritized and attended to immediately.</p>
+          </div>
+
+          <div class="card">
+            <h3>Can I cancel or reschedule my appointment?</h3>
+            <p>Yes, you can cancel or reschedule your appointment by calling us at <a href="tel:+919876543210">+91-9876-543-210</a> at least 24 hours before your scheduled time.</p>
+          </div>
+
+          <div class="card">
+            <h3>Do I need to bring any documents?</h3>
+            <p>Please bring a valid ID, insurance card (if applicable), and any relevant medical reports or test results from previous consultations.</p>
+          </div>
+
+          <div class="card">
+            <h3>What is the appointment fee?</h3>
+            <p>Consultation fees vary by doctor and department. Our team will inform you of the charges when confirming your appointment.</p>
+          </div>
+
+          <div class="card">
+            <h3>Can I get online consultation?</h3>
+            <p>For certain consultations, we offer video consultation options. Please mention your preference when booking your appointment.</p>
+          </div>
+
+          <div class="card">
+            <h3>Is payment required at booking?</h3>
+            <p>No payment is required at booking time. You can pay at the hospital during your visit or through preferred payment methods.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section--light-bg">
+      <div class="container text-center">
+        <h2>Need Emergency Care?</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 2rem;">For life-threatening emergencies, call immediately or visit our emergency department.</p>
+        <a href="tel:+919876543210" class="btn btn-primary" style="background-color: #d32f2f;">🚑 Call Emergency</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Ojas Hospital</h3>
+          <p>Providing quality healthcare services to Gwalior and surrounding communities 24/7.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Emergency</h3>
+          <ul>
+            <li><a href="tel:+919876543210" class="call-now">📞 +91-9876-543-210</a></li>
+            <li>24/7 Available</li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Address</h3>
+          <p>Plot No. 2746, Hospital<br>Dal Bazaar, Lashkar<br>Geeta Colony, Gwalior<br>MP 474009</p>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Ojas Multispeciality Hospital. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/form-validation.js"></script>
+  <script>
+    // Handle form submission
+    document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      if (document.querySelectorAll('.form-error').length === 0) {
+        // Hide form and show thank you message
+        document.getElementById('appointmentForm').style.display = 'none';
+        const confirmPhone = document.getElementById('patientPhone').value;
+        document.getElementById('confirmPhone').textContent = confirmPhone;
+        document.getElementById('thankYouMessage').classList.remove('hidden');
+        
+        // Scroll to message
+        document.getElementById('thankYouMessage').scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  </script>
+</body>
+</html>
